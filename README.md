@@ -2,7 +2,6 @@
 
 **Chinese document seal (stamp) extraction using OpenCV + Vision LLM**
 
-[![PyPI version](https://img.shields.io/pypi/v/seal-extractor.svg)](https://pypi.org/project/seal-extractor/)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -39,10 +38,18 @@ tilted seals, etc.
 ## Installation
 
 ```bash
-pip install seal-extractor
+# Clone the repository
+git clone https://github.com/Hypho/seal-extractor.git
+cd seal-extractor
+
+# Install in editable mode (recommended for development)
+pip install -e .
+
+# Or install dependencies directly
+pip install opencv-python numpy openai
 ```
 
-**Requirements:** Python ≥ 3.10, plus `opencv-python`, `numpy`, `openai` (installed automatically).
+**Requirements:** Python ≥ 3.10
 
 ---
 
@@ -179,7 +186,7 @@ python examples/detection_only.py path/to/contract.jpg
 ## Development
 
 ```bash
-git clone https://github.com/your-username/seal-extractor.git
+git clone https://github.com/Hypho/seal-extractor.git
 cd seal-extractor
 pip install -e ".[dev]"
 pytest tests/

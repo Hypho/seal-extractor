@@ -19,7 +19,15 @@
 ## 安装
 
 ```bash
-pip install seal-extractor
+# 克隆仓库
+git clone https://github.com/Hypho/seal-extractor.git
+cd seal-extractor
+
+# 以开发模式安装（推荐）
+pip install -e .
+
+# 或直接安装依赖
+pip install opencv-python numpy openai
 ```
 
 ---
