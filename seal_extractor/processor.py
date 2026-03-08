@@ -32,9 +32,9 @@ def detect_image_quality(img: np.ndarray) -> dict:
         "sharpness": laplacian_var,
         "brightness": mean_brightness,
         "contrast": contrast,
-        "is_blurry": laplacian_var < 100,
-        "is_dark": mean_brightness < 80,
-        "is_low_contrast": contrast < 30,
+        "is_blurry": bool(laplacian_var < 100),
+        "is_dark": bool(mean_brightness < 80),
+        "is_low_contrast": bool(contrast < 30),
     }
 
 
